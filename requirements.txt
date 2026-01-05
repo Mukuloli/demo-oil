@@ -1,0 +1,9 @@
+pip install livekit-agents[google]~=1.3
+pip install python-dotenv
+pip install livekit-plugins-noise-cancellation~=0.2
+pip install livekit-agents[silero,turn-detector]~=1.3
+pip install livekit-plugins-openai~=1.2
+pip install firebase-admin
+pip install livekit-agents[openai]~=1.3
+pip install pinecone
+pip install google-generativeai
